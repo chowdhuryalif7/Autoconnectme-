@@ -1,0 +1,15 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-12-21T21:35:01.429237Z",
+    "firstAccessTime": "2026-12-21T21:35:01.429237Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "4fa27da6-f734-4549-b540-eac096f69c8e"
+      }
+    },
+    "name": "Hi",
+    "description": "A minimalist social platform for sending instant greetings and making friendly connections with just a single tap.",
+    "runtimeType": 1
+  }]
+}

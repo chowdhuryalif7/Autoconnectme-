@@ -1,0 +1,6 @@
+{
+  "name": "Hello Android",
+  "description": "A beautifully-designed native Android Jetpack Compose welcome and greeting application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
